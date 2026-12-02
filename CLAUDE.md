@@ -9,7 +9,7 @@
 - spec は `.claude/skills/` の社内ルールに従って書く。決めきれない点は決めずに懸念として残す。
 
 ## Git
-- 1つの作業に1つのブランチを切り、PR で main に入れる。main の上でコミット・merge・push しない（hook で止める）。
+- 1つの作業に1つのブランチを切り、PR で main に入れる。main はブランチ保護で直接の push・merge を禁止している。
 - ブランチは判断点ごとに分ける。merge がその承認の記録になる。
   - `intent/NNNN-名前`: intent.md（PO の確定）
   - `spec/NNNN-名前`: spec.md（PO の承認）
