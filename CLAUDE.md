@@ -14,6 +14,7 @@
 ## Git
 - main はブランチ保護で直接の push・merge を禁止している。すべて PR で入れる。
 - 1つの PBI に1つのブランチ `pbi/<Issue番号>-名前` を切り、intent → spec → plan → 実装とテストの順にコミットを積む。PR は最後に1本だけ出し、`Closes #<Issue番号>` を付ける。
+- 例外: つながっていて一緒に作るほうが早い PBI は、1本のブランチにまとめてよい（`pbi/15-16-名前`）。intent・spec は PBI ごとに分けたまま確定し、plan は1つにまとめて番号の小さい PBI のフォルダーに置く。PR は `Closes #15 #16`。
 - PBI 以外: `harness/内容`（CLAUDE.md・Skills・hooks・CI の変更）、`tech/内容`（技術だけの作業。plan.md は `plans/内容/plan.md`）、`fix/内容`（intent の要らない小さな修正）。
 - PR を出したブランチの名前を変えない（PR が閉じる）。
 - push は人の OK をもらってから。merge は人がする。
