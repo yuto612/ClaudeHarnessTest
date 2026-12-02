@@ -1,0 +1,14 @@
+---
+description: 確定した intent から spec.md を作る（設計の段階）
+argument-hint: <intent のフォルダー。例 intent/15-compose-invoice>
+---
+
+$ARGUMENTS/intent.md を読み、既存のコードに組み込むための要件と設計の spec を作る。
+
+- `.claude/skills/` の社内ルール（ブランド・セキュリティ・コンプライアンス・UX）をすべて適用し、spec がそれに従うようにする。使った Skill の名前と版を spec の冒頭に書く。
+- 今あるコードと CLAUDE.md を読み、既存の作りに合わせる。
+- 形は `intent/_templates/spec.md` に従い、$ARGUMENTS/spec.md として書く。開発者がそのまま plan を作れるところまで書き切る。
+- intent の未決の論点は、すべて受け入れ条件で答えるか、懸念として次へ持ち越す。
+- 懸念ははっきり書く。特に、方針どうしがぶつかって両方は満たせない点。決めきれないことは決めず、Claude の提案を添えて懸念の表に載せる。
+- 書き終えたら、各 Skill の「spec を書くときの確認」を満たしているかを確かめる。
+- ブランチ `spec/<フォルダー名>` でコミットし、`Refs #<Issue番号>` を付ける。PR を出す前に止まって人に聞く。

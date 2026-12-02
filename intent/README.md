@@ -1,7 +1,7 @@
 # intent（何を・なぜ）
 
 1つのフォルダーが1つの PBI（ストーリー、1つの変更）。フォルダー名は `<Issue番号>-<名前>`。中に intent.md を置き、確定後に spec.md・plan.md を並べる。
-PBI（GitHub Issue）はカードだけにして、中身の正本はここに置く。書き方は `_template.md`。
+PBI（GitHub Issue）はカードだけにして、中身の正本はここに置く。書き方は `_templates/` のひな形（intent.md・spec.md）に従う。
 確定は PO が intent の PR を merge したことで記録する。一覧・状態・順番はここに書かない（フォルダー、PR、Issue で分かる）。
 
 ## プロダクトの目標（全 intent に共通の背景）
