@@ -8,6 +8,7 @@
 - PBI は GitHub Issue（カードだけ）。番号は Issue の番号を使い、intent・spec・plan は `intent/<Issue番号>-<名前>/` に並べて置く。
 - intent の本文にほかの PBI の番号を書かない（前提は能力として書く）。順番は Issue（バックログ）で決める。
 - 技術だけの作業は plan.md だけを書く。
+- 手順の Skill（/spec など）の引数は intent のフォルダー名だけにする（例: `/spec 15-compose-invoice`）。
 - 実装が plan からずれたら、同じコミットで plan.md も直す。
 - spec は `.claude/skills/` の社内ルールに従って書く。決めきれない点は決めずに懸念として残す。
 
