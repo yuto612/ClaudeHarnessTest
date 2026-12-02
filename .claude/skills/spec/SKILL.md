@@ -1,5 +1,7 @@
 ---
-description: 確定した intent から spec.md を作る（設計の段階）
+name: spec
+description: 確定した intent から spec.md を作る（設計の段階）。PO が intent を確定したあとに人が起動する。
+disable-model-invocation: true
 argument-hint: <intent のフォルダー。例 intent/15-compose-invoice>
 ---
 
