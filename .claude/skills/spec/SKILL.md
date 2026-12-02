@@ -1,6 +1,6 @@
 ---
 name: spec
-description: 確定した intent から spec.md を作る（設計の段階）。intent の確定（merge）を合図に実行する。
+description: 確定した intent から spec.md を作る（設計の段階）。intent の確定を合図に実行する。
 disable-model-invocation: true
 argument-hint: <intent のフォルダー。例 intent/15-compose-invoice>
 ---
@@ -13,4 +13,4 @@ $ARGUMENTS/intent.md を読み、既存のコードに組み込むための要�
 - intent の未決の論点は、すべて受け入れ条件で答えるか、懸念として次へ持ち越す。
 - 懸念ははっきり書く。特に、方針どうしがぶつかって両方は満たせない点。決めきれないことは決めず、Claude の提案を添えて懸念の表に載せる。
 - 書き終えたら、各 Skill の「spec を書くときの確認」を満たしているかを確かめる。
-- ブランチ `spec/<フォルダー名>` でコミットし、`Refs #<Issue番号>` を付ける。PR を出す前に止まって人に聞く。
+- 書き終えたらコミットする前に止まり、担当者（PO）に確定をもらう。OK が出たら PBI のブランチ `pbi/<フォルダー名>` に「spec 確定」としてコミットする。PR はまだ出さない。
